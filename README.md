@@ -2,7 +2,7 @@
 
 A powerful TUI (Terminal User Interface) frontend for llama.cpp written in Go. Lloader provides an intuitive interface for managing, discovering, and running large language models with both local and remote model support.
 
-## Confestion
+## Confession
 
 The code is 95%+ generated just because I was playing with different agents.
 
